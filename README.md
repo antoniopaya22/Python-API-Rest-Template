@@ -1,5 +1,8 @@
 # Python-API-Rest-Template
 
+> [!WARNING]
+> **Proyecto archivado, sin mantenimiento desde 2022.** Sus dependencias tienen vulnerabilidades conocidas: no lo uses en producción. Se conserva como referencia. La plantilla de API que mantengo es [go-rest-template](https://github.com/antoniopaya22/go-rest-template).
+
 ![Python](https://img.shields.io/badge/Python-v3.7-blue.svg?logo=python&longCache=true&logoColor=white&colorB=5e81ac&style=flat-square&colorA=4c566a)
 ![Flask](https://img.shields.io/badge/Flask-v1.1.1-blue.svg?longCache=true&logo=flask&style=flat-square&logoColor=white&colorB=5e81ac&colorA=4c566a)
 ![Flask-SQLAlchemy](https://img.shields.io/badge/Flask--SQLAlchemy-2.4.1-red.svg?longCache=true&style=flat-square&logo=flask&logoColor=white&colorA=4c566a&colorB=5e81ac)
